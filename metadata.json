@@ -1,0 +1,6 @@
+{
+  "name": "Expensemark",
+  "description": "An expense tracking application that categorizes spending and provides monthly financial insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
